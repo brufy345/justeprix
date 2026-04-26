@@ -1,0 +1,14 @@
+C:\Users\brufi\OneDrive\Documents\justeprix\bin\Debug\net10.0\justeprix.exe
+C:\Users\brufi\OneDrive\Documents\justeprix\bin\Debug\net10.0\justeprix.deps.json
+C:\Users\brufi\OneDrive\Documents\justeprix\bin\Debug\net10.0\justeprix.runtimeconfig.json
+C:\Users\brufi\OneDrive\Documents\justeprix\bin\Debug\net10.0\justeprix.dll
+C:\Users\brufi\OneDrive\Documents\justeprix\bin\Debug\net10.0\justeprix.pdb
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\justeprix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\justeprix.AssemblyInfoInputs.cache
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\justeprix.AssemblyInfo.cs
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\justeprix.csproj.CoreCompileInputs.cache
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\justeprix.dll
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\refint\justeprix.dll
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\justeprix.pdb
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\justeprix.genruntimeconfig.cache
+C:\Users\brufi\OneDrive\Documents\justeprix\obj\Debug\net10.0\ref\justeprix.dll
